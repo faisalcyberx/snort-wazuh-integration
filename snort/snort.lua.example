@@ -1,0 +1,9 @@
+-- Reference fragment: merge into your existing Snort 3 configuration.
+-- Adapt HOME_NET and preserve the rest of the distribution configuration.
+HOME_NET = '192.168.56.0/24'
+EXTERNAL_NET = 'any'
+ips =
+{
+    include = '/etc/snort/rules/local.rules'
+}
+alert_fast = { file = true }
