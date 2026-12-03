@@ -74,11 +74,52 @@ See [docs/LAB-SOP.md](docs/LAB-SOP.md) for the complete procedure.
 
 These are examples. Merge settings into your existing configuration; do not blindly overwrite a working configuration.
 
-## Evidence
+## Lab evidence
 
-The `screenshots/` folder is reserved for genuine, sanitized lab screenshots. Add evidence for Snort configuration validation, local rules, ICMP and TCP SYN alerts, Wazuh agent log collection, Wazuh dashboard events (rules 100200 and 100201), and expanded event details.
+The following screenshots document the lab setup, Snort configuration, detection tests, and Wazuh alert investigation.
 
-Before uploading, redact public IP addresses, account identifiers, credentials, tokens, private keys, and unrelated personal information. Do not upload raw sensitive logs. No placeholder or fabricated screenshots are included.
+### 1. Lab environment and Snort setup
+
+![Lab environment verification](screenshots/01-lab-environment-verification.PNG)
+
+![Snort installation](screenshots/02-snort-installation.PNG)
+
+![Snort version verification](screenshots/03-snort-version-verification.PNG)
+
+![Network interface configuration](screenshots/04-network-interface-configuration.PNG)
+
+### 2. Snort configuration and detection
+
+![Snort configuration](screenshots/05-snort-configuration.PNG)
+
+![Snort configuration - additional view](screenshots/05-snort-configuration1.PNG)
+
+![Custom Snort detection rules](screenshots/06-custom-detection-rules.PNG)
+
+![Snort IDS detection](screenshots/07-snort-ids-detection.PNG)
+
+![Snort IDS detection - additional view 1](screenshots/07-snort-ids-detection1.PNG)
+
+![Snort IDS detection - additional view 2](screenshots/07-snort-ids-detection2.PNG)
+
+### 3. Wazuh integration and custom rules
+
+![Wazuh agent integration](screenshots/08-wazuh-agent-integration.PNG)
+
+![Wazuh custom detection rules](screenshots/09-wazuh-custom-rules.PNG)
+
+### 4. Detection validation and alert investigation
+
+![ICMP detection test](screenshots/10-icmp-detection-test.PNG)
+
+![Nmap TCP SYN detection test](screenshots/11-nmap-port-scan-detection.PNG)
+
+![Wazuh security alerts](screenshots/12-wazuh-security-alerts.PNG)
+
+![Wazuh alert investigation](screenshots/13-alert-investigation.PNG)
+
+Before uploading evidence, redact public IP addresses, account identifiers, credentials, tokens, private keys, and unrelated personal information. Do not upload raw sensitive logs. These are genuine lab screenshots; no placeholder images are used.
+
 
 ## Validation summary
 
