@@ -1,0 +1,5 @@
+<!-- Merge inside the existing <ossec_config> root in the agent ossec.conf. -->
+<localfile>
+  <log_format>syslog</log_format>
+  <location>/var/log/snort/alert_fast.txt</location>
+</localfile>
