@@ -1,0 +1,15 @@
+<!-- Merge this group into the existing manager local_rules.xml. Check IDs are unused. -->
+<group name="snort,network,ids,">
+  <rule id="100200" level="7">
+    <match>LAB ICMP Traffic Detected</match>
+    <description>Snort IDS: ICMP network traffic detected</description>
+  </rule>
+  <rule id="100201" level="8">
+    <match>LAB TCP SYN Traffic Detected</match>
+    <description>Snort IDS: TCP SYN traffic detected</description>
+  </rule>
+  <rule id="100202" level="8">
+    <match>LAB HTTP Traffic Detected</match>
+    <description>Snort IDS: HTTP traffic detected</description>
+  </rule>
+</group>
